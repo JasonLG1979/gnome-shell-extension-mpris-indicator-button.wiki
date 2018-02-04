@@ -6,7 +6,7 @@ The preferred method of installation is via the [GNOME Extensions site](https://
 
     ```git clone https://github.com/JasonLG1979/gnome-shell-extensions-mpris-indicator-button.git```
 
-* <b>cd into the gnome-shell-extensions-mpris-indicator-button</b>
+* <b>cd into the gnome-shell-extensions-mpris-indicator-button directory</b>
 
     ```cd gnome-shell-extensions-mpris-indicator-button```
 
