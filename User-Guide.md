@@ -18,11 +18,11 @@ Mouse Wheel Down on the Button - Skips Forward
 
 ### Keyboard Shortcuts
 
-Ctrl + SpaceBar - Play/Pause/Stop toggle
+Ctrl + SpaceBar - Play/Pause/Stop Toggle
 
-Ctrl + Left - Skip Backwards
+Ctrl + Left - Skips Back
 
-Ctrl + Right - Skip Forward
+Ctrl + Right - Skips Forward
 
 
 <i>These work for either the selected or the most current active player if a player is not selected, when the menu is open.<i>
