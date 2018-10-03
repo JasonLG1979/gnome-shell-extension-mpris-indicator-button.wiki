@@ -1,6 +1,6 @@
 ## Useage
 
-For the most part the extension is pretty simple. There are no configuration options. But there are a couple features that are not totally obvious.
+For the most part the extension is pretty simple. There are no configuration options. But there are a couple of features that are not totally obvious.
 
 ### Mouse Actions
 
