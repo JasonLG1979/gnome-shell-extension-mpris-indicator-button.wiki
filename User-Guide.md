@@ -6,26 +6,31 @@ The MPRIS spec allows players to advertise if they can play, pause, skip forward
 
 ### Mouse Actions
 
-Right Clicking on the Button - Raises the active player
+<b>Right Click</b> on the Button - Raises the active player
 
-Mouse Wheel Click on the Button - Play/Pause/Stop Toggle 
+<b>Mouse Wheel Click</b> on the Button - Play/Pause/Stop Toggle 
 
-Mouse Wheel Up on the Button - Skips Back
+<b>Mouse Wheel Up</b> on the Button - Skips Back
 
-Mouse Wheel Down on the Button - Skips Forward
+<b>Mouse Wheel Down</b> on the Button - Skips Forward
 
 <i>Think of it like scrolling through a list.</i>
 
 ### Keyboard Shortcuts
 
-Ctrl + SpaceBar - Play/Pause/Stop Toggle
+<b>Ctrl + SpaceBar</b> - Play/Pause/Stop Toggle
 
-Ctrl + Left - Skips Back
+<b>Ctrl + Left</b> - Skips Back
 
-Ctrl + Right - Skips Forward
+<b>Ctrl + Right</b> - Skips Forward
 
+<i>The above work for either the selected or the most current active player if a player is not selected, when the menu is open.<i>
 
-<i>These work for either the selected or the most current active player if a player is not selected, when the menu is open.<i>
+<b>Spacebar</b> - Raises the currently selected play if any. (default "activate" action)
+
+<b>Up</b> - Cycle up though the players (default action)
+
+<b>Down</b> - Cycle down though the players (default action)
 
  
  
