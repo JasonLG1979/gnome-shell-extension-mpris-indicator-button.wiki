@@ -2,8 +2,6 @@
 
 For the most part the extension is pretty simple. There are no configuration options. But there are a couple features that are not totally obvious.
 
-The MPRIS spec allows players to advertise if they can play, pause, skip forward or back and be raised. Player permitting, you can do all those things with the current active player without opening the extension.
-
 ### Mouse Actions
 
 <b>Right Click</b> on the Button - Raises the active player
