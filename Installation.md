@@ -1,4 +1,4 @@
-The preferred method of installation is via the [GNOME Extensions site](https://extensions.gnome.org) But since there is no compiling necessary installing manually basically amounts to just copy & paste.  
+The preferred method of installation is via the [GNOME Extensions site](https://extensions.gnome.org/extension/1379/mpris-indicator-button/) But since there is no compiling necessary installing manually basically amounts to just copy & paste.  
 
 ## Manual install from git master
 
