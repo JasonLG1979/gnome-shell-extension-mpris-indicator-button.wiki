@@ -22,5 +22,9 @@ For the most part the extension is pretty simple. There are no configuration opt
 
 * <b>Ctrl + Right</b> - Skip Forward
 
+* <b>Ctrl + Up</b> - Raise Volume
+
+* <b>Ctrl + Down</b> - Lower Volume
+
  
  
