@@ -26,5 +26,7 @@ For the most part the extension is pretty simple. There are no configuration opt
 
 * <b>Ctrl + Down</b> - Lower Volume
 
+* <b>Ctrl + Return</b> - Mute Toggle
+
  
  
