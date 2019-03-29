@@ -4,7 +4,7 @@ This extension is a pretty by the book and very basic MPRIS implementation. Most
 
 - <b>DO NOT</b> report bugs here against out of date distro packaged versions of this extension. The only developer supported versions of this extension are the current git master and the most current version [here](https://extensions.gnome.org/extension/1379/mpris-indicator-button/). Once a distro packages and freezes the version of this extension the burden of support falls on the distro. Bugs filed against out of date distro packaged versions will be marked as invalid and closed.
 
-- <b>DO NOT</b> report bugs here complaining that this extension does not work with whatever out of date GNOME Shell version you happen to be using. This extension makes no claim or effort to work with anything but the most current stable version of GNOME Shell. Older versions may exist and be installable via https://extensions.gnome.org but bug fixes and features will not be backported.     
+- <b>DO NOT</b> report bugs here that complain that this extension does not work with whatever out of date GNOME Shell version you happen to be using. This extension makes no claim or effort to work with anything but the most current stable version of GNOME Shell. Older versions may exist and be installable via https://extensions.gnome.org but bug fixes and features will not be backported.     
 
 - Please look though the [issues](https://github.com/JasonLG1979/gnome-shell-extensions-mpris-indicator-button/issues?utf8=%E2%9C%93&q=is%3Aissue), both open and closed to make sure not to file a duplicate issue.    
 
