@@ -10,7 +10,7 @@ This extension is a pretty by the book and very basic MPRIS implementation. Most
 
 - Please look though the [issues](https://github.com/JasonLG1979/gnome-shell-extensions-mpris-indicator-button/issues?utf8=%E2%9C%93&q=is%3Aissue), both open and closed to make sure not to file a duplicate issue.    
 
-- Please remember that no one gets paid to work on this extension, we do it because we enjoy it, so be patient and kind. See the [code of conduct](https://github.com/JasonLG1979/gnome-shell-extension-mpris-indicator-button/blob/master/CODE_OF_CONDUCT.md)
+- Please remember that no one gets paid to work on this extension, we do it because we enjoy it, so be patient and kind. See the [code of conduct](https://github.com/JasonLG1979/gnome-shell-extension-mpris-indicator-button/blob/master/CODE_OF_CONDUCT.md).
 
 - Be prepared to help fix the bug you are reporting. That could mean writing some code if you're capable. At the very least it means providing additional info upon request and/or helping testing potential fixes. "Drive by" bug reports will be closed. 
 
