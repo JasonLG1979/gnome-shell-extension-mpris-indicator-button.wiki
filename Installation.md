@@ -4,11 +4,11 @@ The preferred method of installation is via the [GNOME Extensions site](https://
 
 * <b>Clone the repo</b>
 
-    ```git clone https://github.com/JasonLG1979/gnome-shell-extensions-mpris-indicator-button.git```
+    ```git clone https://github.com/JasonLG1979/gnome-shell-extension-mpris-indicator-button.git```
 
 * <b>cd into the gnome-shell-extensions-mpris-indicator-button directory</b>
 
-    ```cd gnome-shell-extensions-mpris-indicator-button```
+    ```cd gnome-shell-extension-mpris-indicator-button```
 
 * <b>Copy the Extension to ~/.local/share/gnome-shell/extensions/</b>
 
