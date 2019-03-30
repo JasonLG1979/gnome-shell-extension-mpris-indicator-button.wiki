@@ -3,7 +3,7 @@
 For the most part the extension is pretty simple. There are no configuration options. But there are a couple of features that are not totally obvious.
 
 ### Mouse Button Actions
-<i>Mouse button actions affect the active player.</i>
+<i>Mouse button actions affect the active player (the player who's icon is shown in the panel).</i>
 
 * <b>Right Click</b> on the Button - Raise/Minimize Toggle
 
@@ -14,7 +14,7 @@ For the most part the extension is pretty simple. There are no configuration opt
 * <b>Mouse Wheel Down</b> on the Button - Skip Forward
 
 ### Keyboard Shortcuts
-<i>Keyboard shortcuts work for either the selected or active player if a player is not selected, when the menu is open.<i>
+<i>Keyboard shortcuts work for either the selected player or the active player if a player is not selected.<i>
 
 * <b>Ctrl + SpaceBar</b> - Play/Pause/Stop Toggle
 
@@ -28,5 +28,4 @@ For the most part the extension is pretty simple. There are no configuration opt
 
 * <b>Ctrl + Return</b> - Mute Toggle
 
- 
- 
+<i>The volume controls are only shown and functional if the player exposes a working Volume property.</i> 
