@@ -28,4 +28,8 @@ For the most part the extension is pretty simple. There are no configuration opt
 
 * <b>Ctrl + Return</b> - Mute Toggle
 
-<i>The volume controls are only shown and functional if the player exposes a working Volume property.</i> 
+* <b>Shift + Left</b> - Shuffle Toggle
+
+* <b>Shift + Right</b> - Cycle Through Repeat Modes
+
+<i>Volume, Shuffle and Repeat are not supported by all players.</i> 
