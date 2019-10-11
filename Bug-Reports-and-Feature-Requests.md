@@ -1,6 +1,6 @@
 ## Bug Reports
 
-This extension is a pretty by the book and very basic MPRIS implementation. Most players should just work. If something doesn't work as expected with your favorite player, I'm sorry, but to put it bluntly, your favorite player is probably broken.
+Most players should just work. If something doesn't work as expected with your favorite player, I'm sorry, but to put it bluntly, your favorite player is probably broken.
 
 <b>When creating a bug report please follow these simple guidelines:</b> 
 
@@ -16,4 +16,4 @@ This extension is a pretty by the book and very basic MPRIS implementation. Most
 
 ## Feature Requests
 
-There are no plans to add any additional major features to this extension.  
+This extension for the most part is considered feature complete. There are no plans to add any additional major features to this extension. Features that require user configuration will not be considered.  
