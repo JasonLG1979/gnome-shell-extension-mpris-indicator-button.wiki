@@ -32,7 +32,7 @@ Keyboard Shortcuts                  | Action
 
 ![player-section](https://github.com/JasonLG1979/gnome-shell-extensions-mpris-indicator-button/blob/master/data/player-section.png)
 
-<i>Mouse Button Actions and Keyboard Shortcuts are identical to the Indicator icon, except of course they only affect that player.</i>
+<i>Mouse Button Actions and Keyboard Shortcuts are identical to the Indicator icon, except of course that they only affect that player.</i>
 
 Mouse Button Actions                | Action 
 ------------------------------------|------------------------
