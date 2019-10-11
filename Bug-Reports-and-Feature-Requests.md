@@ -8,7 +8,7 @@ Most players should just work. If something doesn't work as expected with your f
 
 - <b>DO NOT</b> report bugs here that complain that this extension does not work with whatever out of date GNOME Shell version you happen to be using. This extension makes no claim or effort to work with anything but the most current stable version of GNOME Shell. Older versions may exist and be installable via https://extensions.gnome.org but bug fixes and features will not be backported. Bugs filed against out of date GNOME Shell versions will be marked as invalid and closed.     
 
-- Please look though the [issues](https://github.com/JasonLG1979/gnome-shell-extensions-mpris-indicator-button/issues?utf8=%E2%9C%93&q=is%3Aissue), both open and closed to make sure not to file a duplicate issue.    
+- Please look though the [issues](https://github.com/JasonLG1979/gnome-shell-extensions-mpris-indicator-button/issues?utf8=%E2%9C%93&q=is%3Aissue), both open and closed and [Known Player Bugs](https://github.com/JasonLG1979/gnome-shell-extension-mpris-indicator-button/wiki/Known-Player-Bugs) to make sure not to file a duplicate issue.    
 
 - Please remember that no one gets paid to work on this extension, we do it because we enjoy it, so be patient and kind. See the [code of conduct](https://github.com/JasonLG1979/gnome-shell-extension-mpris-indicator-button/blob/master/CODE_OF_CONDUCT.md).
 
