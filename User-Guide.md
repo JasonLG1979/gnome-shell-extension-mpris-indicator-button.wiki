@@ -60,6 +60,8 @@ Keyboard Shortcuts                  | Action
 
 ![media-controls](https://github.com/JasonLG1979/gnome-shell-extensions-mpris-indicator-button/blob/master/data/media-controls.png)
 
+<i>Not all players support shuffle/repeat functionality.</i>
+
 Mouse Button Actions                | Action 
 ------------------------------------|------------------------
 <kbd>Secondary Click</kbd>          | Play/Pause/Stop Toggle
