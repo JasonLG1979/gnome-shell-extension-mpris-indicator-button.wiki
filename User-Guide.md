@@ -1,35 +1,96 @@
 ## Useage
 
-For the most part the extension is pretty simple. There are no configuration options. But there are a couple of features that are not totally obvious.
+For the most part the extension is pretty simple. There are no configuration options.
 
-### Mouse Button Actions
-<i>Mouse button actions affect the active player (the player who's icon is shown in the panel).</i>
+<i>Not all players expose the below features or functionality. If a feature or functionality below is not present or is non-functional in this extension for a particular player it is because it is not exposed by the player or that that feature or functionality is broken in that player.</i>      
 
-* <b>Right Click</b> on the Button - Raise/Minimize Toggle
+### Indicator icon
 
-* <b>Mouse Wheel Click</b> on the Button - Play/Pause/Stop Toggle
+![indicator-icon](https://github.com/JasonLG1979/gnome-shell-extensions-mpris-indicator-button/blob/master/data/indicator-icon.png)
 
-* <b>Mouse Wheel Up</b> on the Button - Skip Back
+<i>Mouse Button Actions and Keyboard Shortcuts affect the active player (the player who's icon is shown in the panel).<i>
 
-* <b>Mouse Wheel Down</b> on the Button - Skip Forward
+Mouse Button Actions                | Action 
+------------------------------------|------------------------
+<kbd>Secondary Click</kbd>          | Raise/Minimize Toggle
+<kbd>Mouse Wheel Click</kbd>        | Play/Pause/Stop Toggle
+<kbd>Mouse Wheel Up</kbd>           | Skip Back
+<kbd>Mouse Wheel Down</kbd>         | Skip Forward
 
-### Keyboard Shortcuts
-<i>Keyboard shortcuts work for either the selected player or the active player if a player is not selected.<i>
+Keyboard Shortcuts                  | Action 
+------------------------------------|------------------------
+<kbd>Ctrl</kbd>+<kbd>Space</kbd>    | Play/Pause/Stop Toggle
+<kbd>Ctrl</kbd>+<kbd>Left</kbd>     | Skip Back
+<kbd>Ctrl</kbd>+<kbd>Right</kbd>    | Skip Forward
+<kbd>Ctrl</kbd>+<kbd>Up</kbd>       | Volume Up
+<kbd>Ctrl</kbd>+<kbd>Down</kbd>     | Volume Down
+<kbd>Ctrl</kbd>+<kbd>Return</kbd>   | Mute Toggle
+<kbd>Shift</kbd>+<kbd>Left</kbd>    | Shuffle Toggle
+<kbd>Shift</kbd>+<kbd>Right</kbd>   | Cycle Through Repeat Modes
 
-* <b>Ctrl + SpaceBar</b> - Play/Pause/Stop Toggle
+### Player Section
 
-* <b>Ctrl + Left</b> - Skip Back
+![player-section](https://github.com/JasonLG1979/gnome-shell-extensions-mpris-indicator-button/blob/master/data/player-section.png)
 
-* <b>Ctrl + Right</b> - Skip Forward
+<i>Mouse Button Actions and Keyboard Shortcuts are identical to the Indicator icon, except of course they only affect that player.</i>
 
-* <b>Ctrl + Up</b> - Raise Volume
+Mouse Button Actions                | Action 
+------------------------------------|------------------------
+<kbd>Secondary Click</kbd>          | Raise/Minimize Toggle
+<kbd>Mouse Wheel Click</kbd>        | Play/Pause/Stop Toggle
+<kbd>Mouse Wheel Up</kbd>           | Skip Back
+<kbd>Mouse Wheel Down</kbd>         | Skip Forward
 
-* <b>Ctrl + Down</b> - Lower Volume
+Keyboard Shortcuts                  | Action 
+------------------------------------|------------------------
+<kbd>Ctrl</kbd>+<kbd>Space</kbd>    | Play/Pause/Stop Toggle
+<kbd>Ctrl</kbd>+<kbd>Left</kbd>     | Skip Back
+<kbd>Ctrl</kbd>+<kbd>Right</kbd>    | Skip Forward
+<kbd>Ctrl</kbd>+<kbd>Up</kbd>       | Volume Up
+<kbd>Ctrl</kbd>+<kbd>Down</kbd>     | Volume Down
+<kbd>Ctrl</kbd>+<kbd>Return</kbd>   | Mute Toggle
+<kbd>Shift</kbd>+<kbd>Left</kbd>    | Shuffle Toggle
+<kbd>Shift</kbd>+<kbd>Right</kbd>   | Cycle Through Repeat Modes
 
-* <b>Ctrl + Return</b> - Mute Toggle
+<i>In addition the close/quit button allows you to quit the player if supported by the player.</i>
 
-* <b>Shift + Left</b> - Shuffle Toggle
+![close-button](https://github.com/JasonLG1979/gnome-shell-extensions-mpris-indicator-button/blob/master/data/close-button.png)
 
-* <b>Shift + Right</b> - Cycle Through Repeat Modes
+### Media Controls Section
 
-<i>Volume, Shuffle and Repeat are not supported by all players.</i> 
+![media-controls](https://github.com/JasonLG1979/gnome-shell-extensions-mpris-indicator-button/blob/master/data/media-controls.png)
+
+Mouse Button Actions                | Action 
+------------------------------------|------------------------
+<kbd>Secondary Click</kbd>          | Play/Pause/Stop Toggle
+<kbd>Mouse Wheel Up</kbd>           | Skip Back
+<kbd>Mouse Wheel Down</kbd>         | Skip Forward
+
+Keyboard Shortcuts                  | Action 
+------------------------------------|------------------------
+<kbd>Ctrl</kbd>+<kbd>Space</kbd>    | Play/Pause/Stop Toggle
+<kbd>Ctrl</kbd>+<kbd>Left</kbd>     | Skip Back
+<kbd>Ctrl</kbd>+<kbd>Right</kbd>    | Skip Forward
+<kbd>Ctrl</kbd>+<kbd>Up</kbd>       | Volume Up
+<kbd>Ctrl</kbd>+<kbd>Down</kbd>     | Volume Down
+<kbd>Ctrl</kbd>+<kbd>Return</kbd>   | Mute Toggle
+<kbd>Shift</kbd>+<kbd>Left</kbd>    | Shuffle Toggle
+<kbd>Shift</kbd>+<kbd>Right</kbd>   | Cycle Through Repeat Modes
+
+### Volume Section
+
+![volume-control](https://github.com/JasonLG1979/gnome-shell-extensions-mpris-indicator-button/blob/master/data/volume-control.png)
+
+<i>The volume controls function much like the system volume controls in addition to the added Mouse Button Action(s).</i>
+
+Mouse Button Actions                | Action 
+------------------------------------|------------------------
+<kbd>Secondary Click</kbd>          | Mute Toggle
+
+### Playlists & Tracklist Sections
+
+![playlists](https://github.com/JasonLG1979/gnome-shell-extensions-mpris-indicator-button/blob/master/data/playlists.png)
+
+![tracklist](https://github.com/JasonLG1979/gnome-shell-extensions-mpris-indicator-button/blob/master/data/tracklist.png)
+
+<i>Most players do not support playlists or tracklists.</i>
