@@ -52,9 +52,9 @@ Keyboard Shortcuts                  | Action
 <kbd>Shift</kbd>+<kbd>Left</kbd>    | Shuffle Toggle
 <kbd>Shift</kbd>+<kbd>Right</kbd>   | Cycle Through Repeat Modes
 
-<i>In addition the close/quit button allows you to quit the player if supported by the player.</i>
-
 ![close-button](https://github.com/JasonLG1979/gnome-shell-extensions-mpris-indicator-button/blob/master/data/close-button.png)
+
+<i>In addition the close/quit button allows you to quit the player if supported by the player.</i>
 
 ### Media Controls Section
 
