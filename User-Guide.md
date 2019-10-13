@@ -94,10 +94,14 @@ Mouse Button Actions                | Action
 ------------------------------------|------------------------
 <kbd>Secondary Click</kbd>          | Mute Toggle
 
-### Playlists & Tracklist Sections
+### Playlists & Tracklist Menus
 
 ![playlists](https://github.com/JasonLG1979/gnome-shell-extensions-mpris-indicator-button/blob/master/data/playlists.png)
 
 ![tracklist](https://github.com/JasonLG1979/gnome-shell-extensions-mpris-indicator-button/blob/master/data/tracklist.png)
+
+<i>The Playlists & Tracklist Menus function how you would expect.</i>
+
+<i>Clicking on a Track or Playlist tell the player to go to that Track or Activate that Playlist.</i>
 
 <i>Most players do not support playlists or tracklists.</i>
