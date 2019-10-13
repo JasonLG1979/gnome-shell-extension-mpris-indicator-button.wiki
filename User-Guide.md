@@ -1,9 +1,11 @@
 ## Useage
 
-For the most part the extension is pretty simple. There are no configuration options.
+For the most part this extension is pretty simple. There are no configuration options.
+##
+This is a list of the possible features and functionality of this extension. Not all players expose/support the below features or functionality via MPRIS. If a feature or functionality is not present or is non-functional in this extension for a given player it is because it is not exposed/supported by that player, or it is broken in that player's MPRIS implementation. A player may expose/support several, none or all of the below features or functionality in random combination.
 
-<i>Not all players expose the below features or functionality. If a feature or functionality below is not present or is non-functional in this extension for a particular player it is because it is not exposed by the player or that that feature or functionality is broken in that player.</i>      
-
+<i>In practice that means generally, if you see a UI element it works and does stuff. Otherwise if you don't see a UI element, well, you can't do whatever it was supposed to do via MPRIS in that player anyway, that's why it's hidden. Keyboard Shortcuts & Mouse Button Actions either work or they don't, again depending on if the Action is exposed/supported by that player via MPRIS.</i>
+##
 ### Indicator icon
 
 ![indicator-icon](https://github.com/JasonLG1979/gnome-shell-extensions-mpris-indicator-button/blob/master/data/indicator-icon.png)
@@ -27,7 +29,7 @@ Keyboard Shortcuts                  | Action
 <kbd>Ctrl</kbd>+<kbd>Return</kbd>   | Mute Toggle
 <kbd>Shift</kbd>+<kbd>Left</kbd>    | Shuffle Toggle
 <kbd>Shift</kbd>+<kbd>Right</kbd>   | Cycle Through Repeat Modes
-
+##
 ### Player Section
 
 ![player-section](https://github.com/JasonLG1979/gnome-shell-extensions-mpris-indicator-button/blob/master/data/player-section.png)
@@ -55,7 +57,7 @@ Keyboard Shortcuts                  | Action
 ![close-button](https://github.com/JasonLG1979/gnome-shell-extensions-mpris-indicator-button/blob/master/data/close-button.png)
 
 <i>In addition the close/quit button allows you to quit the player if supported by the player.</i>
-
+##
 ### Media Controls Section
 
 ![media-controls](https://github.com/JasonLG1979/gnome-shell-extensions-mpris-indicator-button/blob/master/data/media-controls.png)
@@ -78,7 +80,7 @@ Keyboard Shortcuts                  | Action
 <kbd>Ctrl</kbd>+<kbd>Return</kbd>   | Mute Toggle
 <kbd>Shift</kbd>+<kbd>Left</kbd>    | Shuffle Toggle
 <kbd>Shift</kbd>+<kbd>Right</kbd>   | Cycle Through Repeat Modes
-
+##
 ### Volume Section
 
 ![volume-control](https://github.com/JasonLG1979/gnome-shell-extensions-mpris-indicator-button/blob/master/data/volume-control.png)
