@@ -17,7 +17,7 @@ There is no black or whitelisting of the below features or functionality in this
 <i>The sort order to determine the active player is:</i>
 
  ```js
-focused > playbackStatus > userTime > statusTime > playerName > mostRecentlyAdded
+focused > playbackStatus > userTime > statusTime > mostRecentlyAdded
 ```
 ##
 Mouse Button Actions                | Action     &nbsp;
