@@ -26,6 +26,8 @@ Mouse Button Actions                | Action     &nbsp;
 <kbd>Mouse Wheel Click</kbd>        | Play/Pause/Stop Toggle
 <kbd>Mouse Wheel Up</kbd>           | Skip Back
 <kbd>Mouse Wheel Down</kbd>         | Skip Forward
+<kbd>Mouse Wheel Left</kbd>         | Volume Down
+<kbd>Mouse Wheel Right</kbd>        | Volume Up
 <b>Keyboard Shortcuts</b>           | <b>Action</b>
 <kbd>Ctrl</kbd>+<kbd>Space</kbd>    | Play/Pause/Stop Toggle
 <kbd>Ctrl</kbd>+<kbd>Left</kbd>     | Skip Back
@@ -42,13 +44,15 @@ Mouse Button Actions                | Action     &nbsp;
 
 <i>Mouse Button Actions and Keyboard Shortcuts are identical to the Indicator icon, except of course that they only affect that player.</i>
 ##
-Mouse Button Actions                | Action
-:-----------------------------------|:--------------------------
+Mouse Button Actions                | Action     &nbsp;
+:-----------------------------------|:-------------------------
 <kbd>Secondary Click</kbd>          | Raise/Minimize Toggle
 <kbd>Mouse Wheel Click</kbd>        | Play/Pause/Stop Toggle
 <kbd>Mouse Wheel Up</kbd>           | Skip Back
 <kbd>Mouse Wheel Down</kbd>         | Skip Forward
-<b>Keyboard Shortcuts</b>           | <b>Action</b> 
+<kbd>Mouse Wheel Left</kbd>         | Volume Down
+<kbd>Mouse Wheel Right</kbd>        | Volume Up
+<b>Keyboard Shortcuts</b>           | <b>Action</b>
 <kbd>Ctrl</kbd>+<kbd>Space</kbd>    | Play/Pause/Stop Toggle
 <kbd>Ctrl</kbd>+<kbd>Left</kbd>     | Skip Back
 <kbd>Ctrl</kbd>+<kbd>Right</kbd>    | Skip Forward
@@ -68,12 +72,14 @@ Mouse Button Actions                | Action
 
 <i>Not all players support shuffle/repeat functionality.</i>
 ##
-Mouse Button Actions                | Action 
-:-----------------------------------|:------------------------
+Mouse Button Actions                | Action     &nbsp;
+:-----------------------------------|:-------------------------
 <kbd>Secondary Click</kbd>          | Play/Pause/Stop Toggle
 <kbd>Mouse Wheel Up</kbd>           | Skip Back
 <kbd>Mouse Wheel Down</kbd>         | Skip Forward
-<b>Keyboard Shortcuts</b>           | <b>Action</b> 
+<kbd>Mouse Wheel Left</kbd>         | Volume Down
+<kbd>Mouse Wheel Right</kbd>        | Volume Up
+<b>Keyboard Shortcuts</b>           | <b>Action</b>
 <kbd>Ctrl</kbd>+<kbd>Space</kbd>    | Play/Pause/Stop Toggle
 <kbd>Ctrl</kbd>+<kbd>Left</kbd>     | Skip Back
 <kbd>Ctrl</kbd>+<kbd>Right</kbd>    | Skip Forward
