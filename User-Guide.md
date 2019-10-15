@@ -90,7 +90,6 @@ Mouse Button Actions                | Action     &nbsp;
 <kbd>Mouse Wheel Left</kbd>         | Volume Down
 <kbd>Mouse Wheel Right</kbd>        | Volume Up
 <b>Keyboard Shortcuts</b>           | <b>Action</b>
-<b>Keyboard Shortcuts</b>           | <b>Action</b>
 <kbd>Ctrl</kbd>+<kbd>Space</kbd>    | Play/Pause/Stop Toggle
 <kbd>Ctrl</kbd>+<kbd>Left</kbd>     | Skip Back
 <kbd>Ctrl</kbd>+<kbd>Right</kbd>    | Skip Forward
