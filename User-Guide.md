@@ -44,6 +44,7 @@ Mouse Button Actions                | Action     &nbsp;
 <kbd>Ctrl</kbd>+<kbd>Return</kbd>   | Mute Toggle
 <kbd>Shift</kbd>+<kbd>Left</kbd>    | Shuffle Toggle
 <kbd>Shift</kbd>+<kbd>Right</kbd>   | Cycle Repeat Modes
+<kbd>Shift</kbd>+<kbd>Return</kbd>  | Raise/Minimize Toggle
 * * * *
 ### Player Section
 
@@ -68,6 +69,8 @@ Mouse Button Actions                | Action     &nbsp;
 <kbd>Ctrl</kbd>+<kbd>Return</kbd>   | Mute Toggle
 <kbd>Shift</kbd>+<kbd>Left</kbd>    | Shuffle Toggle
 <kbd>Shift</kbd>+<kbd>Right</kbd>   | Cycle Repeat Modes
+<kbd>Shift</kbd>+<kbd>Return</kbd>  | Raise/Minimize Toggle
+* * * *
 ##
 ![close-button](https://github.com/JasonLG1979/gnome-shell-extensions-mpris-indicator-button/blob/master/data/close-button.png)
 
@@ -87,6 +90,7 @@ Mouse Button Actions                | Action     &nbsp;
 <kbd>Mouse Wheel Left</kbd>         | Volume Down
 <kbd>Mouse Wheel Right</kbd>        | Volume Up
 <b>Keyboard Shortcuts</b>           | <b>Action</b>
+<b>Keyboard Shortcuts</b>           | <b>Action</b>
 <kbd>Ctrl</kbd>+<kbd>Space</kbd>    | Play/Pause/Stop Toggle
 <kbd>Ctrl</kbd>+<kbd>Left</kbd>     | Skip Back
 <kbd>Ctrl</kbd>+<kbd>Right</kbd>    | Skip Forward
@@ -95,6 +99,7 @@ Mouse Button Actions                | Action     &nbsp;
 <kbd>Ctrl</kbd>+<kbd>Return</kbd>   | Mute Toggle
 <kbd>Shift</kbd>+<kbd>Left</kbd>    | Shuffle Toggle
 <kbd>Shift</kbd>+<kbd>Right</kbd>   | Cycle Repeat Modes
+<kbd>Shift</kbd>+<kbd>Return</kbd>  | Raise/Minimize Toggle
 * * * *
 ### Volume Section
 
