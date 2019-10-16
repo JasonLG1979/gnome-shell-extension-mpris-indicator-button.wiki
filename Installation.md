@@ -12,7 +12,7 @@ The preferred method of installation is via the [GNOME Extensions site](https://
 
 * <b>Copy the Extension to ~/.local/share/gnome-shell/extensions/</b>
 
-    ```cp -a mprisindicatorbutton@JasonLG1979.github.io ~/.local/share/gnome-shell/extensions/```
+    ```cp -a mprisindicatorbutton@JasonLG1979.github.io ~/.local/share/gnome-shell/extensions/mprisindicatorbutton@JasonLG1979.github.io/```
 
 * <b>Restart GNOME Shell or logout and then back in</b>
 
