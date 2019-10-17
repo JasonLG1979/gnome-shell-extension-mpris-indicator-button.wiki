@@ -33,7 +33,7 @@ Shuffle and LoopStatus is broken.
 ### Spotify
 
 The Linux client's MPRIS Implementation is minimally functional. 
-  * [bug report](https://community.spotify.com/t5/Desktop-Linux-Windows-Web-Player/MPRIS-Implementation-is-severely-broken-in-the-Linux-client/td-p/1661880)
+  * [bug report](https://community.spotify.com/t5/Desktop-Linux/Proper-MPRIS-support/m-p/4755748)
 
 ### Chromium/Chrome
 
