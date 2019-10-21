@@ -17,15 +17,16 @@ There is no black or whitelisting of the below features or functionality in this
 # Features
 ### Indicator icon
 
-![indicator-icon](https://github.com/JasonLG1979/gnome-shell-extensions-mpris-indicator-button/blob/master/data/indicator-icon.png)
+![indicator-icon](https://github.com/JasonLG1979/gnome-shell-extensions-mpris-indicator-button/blob/master/data/tooltip.png)
 
-<i>Mouse Button Actions and Keyboard Shortcuts affect the active player (the player who's icon is shown in the panel).<i>
+<i>The indicator icon features a tooltip with the active player's current track info and playback status.
 
 <i>The sort order to determine the active player is:</i>
 
  ```js
 focused > playbackStatus > userTime > statusTime > mostRecentlyAdded
 ```
+<i>Mouse Button Actions and Keyboard Shortcuts affect the active player.<i>
 ##
 Mouse Button Actions                | Action     &nbsp;
 :-----------------------------------|:-------------------------
@@ -70,7 +71,6 @@ Mouse Button Actions                | Action     &nbsp;
 <kbd>Shift</kbd>+<kbd>Left</kbd>    | Shuffle Toggle
 <kbd>Shift</kbd>+<kbd>Right</kbd>   | Cycle Repeat Modes
 <kbd>Shift</kbd>+<kbd>Return</kbd>  | Raise/Minimize Toggle
-* * * *
 ##
 ![close-button](https://github.com/JasonLG1979/gnome-shell-extensions-mpris-indicator-button/blob/master/data/close-button.png)
 
