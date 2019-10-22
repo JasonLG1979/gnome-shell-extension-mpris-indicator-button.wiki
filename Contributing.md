@@ -1,1 +1,3 @@
-Found a bug you can fix, think there's a better way to do what we're doing, or just want to clean up a bit of code? Great put in a Pull Request! We welcome all contributions and people of all skill levels. The review process is very informal. Basically if your code works, is readable and objectively better than what we currently got, it will more than likely be merged.  
+Found a bug you can fix, think there's a better way to do what we're doing, or just want to clean up a bit of code? Great put in a Pull Request! We welcome all contributions and people of all skill levels. The review process is very informal. Basically if your code works, is readable and objectively better than what we currently got, it will more than likely be merged.
+
+<b>Please Also Read The [Bug Reports and Feature Requests](https://github.com/JasonLG1979/gnome-shell-extension-mpris-indicator-button/wiki/Bug-Reports-and-Feature-Requests) Page</b>  
