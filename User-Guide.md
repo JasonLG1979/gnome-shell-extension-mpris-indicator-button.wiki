@@ -123,6 +123,6 @@ Mouse Button Actions                | Action
 
 <i>The Playlists & Tracklist Menus function how you would expect.</i>
 
-<i>Clicking on a Track or Playlist tell the player to go to that Track or Activate that Playlist.</i>
+<i>Clicking on a Track or Playlist tells the player to go to that Track or Activate that Playlist.</i>
 
 <i>Most players do not support playlists or tracklists.</i>
