@@ -32,6 +32,8 @@ Mouse Button Actions                | Action     &nbsp;
 :-----------------------------------|:-------------------------
 <kbd>Secondary Click</kbd>          | Raise/Minimize Toggle
 <kbd>Mouse Wheel Click</kbd>        | Play/Pause/Stop Toggle
+<kbd>Forward Click</kbd>            | Volume Down
+<kbd>Back Click</kbd>               | Volume Up
 <kbd>Mouse Wheel Up</kbd>           | Skip Back
 <kbd>Mouse Wheel Down</kbd>         | Skip Forward
 <kbd>Mouse Wheel Left</kbd>         | Volume Down
@@ -57,6 +59,8 @@ Mouse Button Actions                | Action     &nbsp;
 :-----------------------------------|:-------------------------
 <kbd>Secondary Click</kbd>          | Raise/Minimize Toggle
 <kbd>Mouse Wheel Click</kbd>        | Play/Pause/Stop Toggle
+<kbd>Forward Click</kbd>            | Volume Down
+<kbd>Back Click</kbd>               | Volume Up
 <kbd>Mouse Wheel Up</kbd>           | Skip Back
 <kbd>Mouse Wheel Down</kbd>         | Skip Forward
 <kbd>Mouse Wheel Left</kbd>         | Volume Down
